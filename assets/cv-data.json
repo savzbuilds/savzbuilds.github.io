@@ -1,11 +1,11 @@
 {
     "profile": {
         "name": "Santiago Villavicencio",
-        "title": "Software Developer",
+        "title": "Software Developer & DevOps",
         "email": "villavicencioandrs@gmail.com",
         "phone": "+49 155 63613195",
         "location": "Landshut, Bavaria, Germany",
-        "bio": "Master's student in Computer Science with 3+ years of professional software development experience. Specialized in automotive software development, cloud technologies, and AI/LLM integration. Experienced in MCP (Model Context Protocol), local LLM deployment using Ollama, LangChain4j with Quarkus framework. Passionate about building intelligent applications and always open to exchanging ideas and collaborating on innovative projects.",
+        "bio": "Master's student in Computer Science with over three years of professional software development experience. I focus on automotive software, cloud technologies, and AI/LLM integration, with practical experience in MCP (Model Context Protocol), local LLM deployment via Ollama, and LangChain4j with the Quarkus framework. I enjoy building intelligent applications and collaborating on innovative projects.",
         "profileImage": "assets/profile.jpg",
         "social": [
             {
@@ -30,16 +30,16 @@
             "current": true,
             "description": "Software development for the automotive sector with 3+ years of professional experience in Java and cloud technologies. Currently working on team efficiency improvements through VS Code with GitHub Copilot integration",
             "highlights": [
-                "Participation in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
-                "Processing of user stories and business requirements",
-                "Ensuring business logic through unit and integration tests",
-                "Analysis and resolution of defects and incidents",
-                "AWS cloud infrastructure management and RESTful Web Services implementation",
-                "Documentation and knowledge transfer",
-                "Exploration of AI/LLM integration for automation and productivity enhancement",
-                "Developed specialized VS Code agents and custom skills to improve team productivity",
-                "Configured MCP servers through Docker for seamless integration",
-                "Worked on 2 additional automotive software projects with focus on system reliability"
+                "Participate in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
+                "Translate user stories and business requirements into technical implementations",
+                "Use unit and integration tests to verify business logic",
+                "Analyze and resolve software defects and incidents",
+                "Manage AWS cloud infrastructure and implement RESTful Web Services",
+                "Create documentation and lead knowledge transfer sessions",
+                "Integrate AI/LLM tools to automate tasks and increase productivity",
+                "Develop custom VS Code agents and skills to streamline team workflows",
+                "Deploy MCP servers using Docker",
+                "Contributed to two additional automotive software projects focusing on system reliability"
             ],
             "technologies": [
                 "AWS",
@@ -63,13 +63,13 @@
             "current": false,
             "description": "Internship in Portfolio Application & DevOps Services for automotive software development",
             "highlights": [
-                "Participated in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
-                "Processed user stories and technical tasks",
-                "Ensured business functionality through unit and integration tests",
-                "Delivered presentations of work results to customers",
+                "Participated in Scrum ceremonies",
+                "Handled user stories and technical tasks",
+                "Verified business functionality through unit and integration testing",
+                "Presented project results to customers",
                 "Analyzed and fixed defects",
-                "Analyzed and processed incidents according to Service Level Agreements",
-                "Documentation"
+                "Handled incidents according to Service Level Agreements (SLAs)",
+                "Produced technical documentation"
             ],
             "technologies": [
                 "AWS",
@@ -88,10 +88,10 @@
             "current": false,
             "description": "Software development and cloud technology projects using modern web frameworks",
             "highlights": [
-                "Supported projects with Blazor web framework using GitHub as repository",
-                "Created workflows to automate tasks",
-                "Created ChatBots in MS Teams for customer inquiries",
-                "Git repository management and version control"
+                "Developed projects using the Blazor web framework and GitHub",
+                "Built workflows to automate repetitive tasks",
+                "Created MS Teams ChatBots for customer inquiries",
+                "Managed Git repositories and version control"
             ],
             "technologies": [
                 "Blazor",
@@ -150,7 +150,7 @@
             "field": "Computer Science (Informatik)",
             "startDate": "2025-03",
             "endDate": "2026-09",
-            "description": "Graduate program in Computer Science with focus on artificial intelligence, machine learning, and LLM integration. Current semester includes mobile application development with Kotlin, machine learning coursework, neural networks, and AI system architecture. Advanced software engineering module focusing on managing complex software projects and career development."
+            "description": "Graduate program in Computer Science focused on AI, machine learning, and LLM integration. Current coursework includes mobile development with Kotlin, neural networks, and AI system architecture. Also studying advanced software engineering for complex project management and professional development."
         },
         {
             "id": 2,
