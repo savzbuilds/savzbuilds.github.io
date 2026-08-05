@@ -1,0 +1,133 @@
+[
+    {
+        "id": 1,
+        "order": 1,
+        "company": "NTT DATA",
+        "position": "Software Developer (Student Worker)",
+        "startDate": "2023-02",
+        "endDate": null,
+        "current": true,
+        "description": "Automotive software development in Java and cloud technologies, plus setting up GitHub Copilot, Copilot CLI, custom agents, and MCP tooling for the team, directly in the IDE.",
+        "highlights": [
+            "Participate in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
+            "Translate user stories and business requirements into technical implementations",
+            "Use unit and integration tests to verify business logic",
+            "Analyze and resolve software defects and incidents",
+            "Manage AWS cloud infrastructure and implement RESTful Web Services",
+            "Create documentation and lead knowledge transfer sessions",
+            "Integrate GitHub Copilot and Copilot CLI to automate repetitive tasks",
+            "Build custom VS Code agents, Agent Skills, and instructions for the team",
+            "Configure MCP servers via VS-Code-MCP and wire them into Grafana for monitoring",
+            "Set internal guidelines for deploying and using Agents/LLMs, including keeping Copilot and token usage cost-effective",
+            "Contributed to two additional automotive software projects focusing on system reliability"
+        ],
+        "technologies": [
+            "AWS",
+            "RESTful Web Services",
+            "Git",
+            "Java",
+            "Python",
+            "Scrum",
+            "VS Code",
+            "GitHub Copilot",
+            "GitHub Copilot CLI",
+            "Docker",
+            "MCP",
+            "Grafana",
+            "Tempo",
+            "Ollama",
+            "Quarkus"
+        ]
+    },
+    {
+        "id": 2,
+        "order": 2,
+        "company": "NTT DATA",
+        "position": "Software Developer (Internship)",
+        "startDate": "2022-10",
+        "endDate": "2023-02",
+        "current": false,
+        "description": "Internship in Portfolio Application and DevOps Services for automotive software development",
+        "highlights": [
+            "Participated in Scrum ceremonies",
+            "Handled user stories and technical tasks",
+            "Verified business functionality through unit and integration testing",
+            "Presented project results to customers",
+            "Analyzed and fixed defects",
+            "Handled incidents according to Service Level Agreements (SLAs)",
+            "Produced technical documentation"
+        ],
+        "technologies": [
+            "AWS",
+            "Git",
+            "Java",
+            "Scrum",
+            "Testing"
+        ]
+    },
+    {
+        "id": 3,
+        "order": 3,
+        "company": "TÜV SÜD",
+        "position": "Software Developer (Student Worker)",
+        "startDate": "2021-10",
+        "endDate": "2022-09",
+        "current": false,
+        "description": "Software development and cloud technology projects using modern web frameworks",
+        "highlights": [
+            "Developed projects using the Blazor web framework and GitHub",
+            "Built workflows to automate repetitive tasks",
+            "Created MS Teams ChatBots for customer inquiries",
+            "Managed Git repositories and version control"
+        ],
+        "technologies": [
+            "Blazor",
+            "Git",
+            "OutSystems",
+            "C#",
+            "Workflow Automation"
+        ]
+    },
+    {
+        "id": 4,
+        "order": 4,
+        "company": "Valeria Espresso Panini Bar",
+        "position": "Barista",
+        "startDate": "2021-06",
+        "endDate": "2021-09",
+        "current": false,
+        "description": "Customer service and beverage preparation in a professional café environment",
+        "highlights": [
+            "Coffee and liqueur preparation with attention to detail",
+            "Customer service and relationship management"
+        ],
+        "technologies": [
+            "Customer Service"
+        ]
+    },
+    {
+        "id": 5,
+        "order": 5,
+        "company": "Vittal (Self-employed)",
+        "position": "Java Developer",
+        "startDate": "2020-07",
+        "endDate": "2020-08",
+        "current": false,
+        "description": "Development of a comprehensive Java program for a new water treatment company",
+        "highlights": [
+            "Full-stack Java application development",
+            "Database: MySQL with JDBC connectivity",
+            "IDEs: NetBeans, IntelliJ IDEA",
+            "Reports: iReport",
+            "Repository: GitHub"
+        ],
+        "technologies": [
+            "Java",
+            "MySQL",
+            "NetBeans",
+            "IntelliJ IDEA",
+            "iReport",
+            "GitHub"
+        ]
+    }
+]

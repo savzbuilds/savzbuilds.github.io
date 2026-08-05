@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "order": 1,
+        "institution": "Hochschule Landshut",
+        "degree": "Master of Science",
+        "field": "Computer Science (Informatik)",
+        "startDate": "2025-03",
+        "endDate": "2026-11",
+        "description": "Graduate program in Computer Science focused on AI, machine learning, and LLM integration. Current coursework includes mobile development with Kotlin, neural networks, and AI system architecture. Also studying advanced software engineering for complex project management and professional development."
+    },
+    {
+        "id": 2,
+        "order": 2,
+        "institution": "Hochschule Landshut",
+        "degree": "Bachelor of Science",
+        "field": "Computer Science (Informatik)",
+        "startDate": "2021-10",
+        "endDate": "2024-11",
+        "description": "Comprehensive coursework covering algorithms, artificial intelligence, data structures, software engineering, database systems, and web development. Bachelor's thesis focused on practical software development solutions."
+    },
+    {
+        "id": 3,
+        "order": 3,
+        "institution": "Universidad Técnica de Ambato",
+        "degree": "Software Engineering",
+        "field": "Software",
+        "startDate": "2018",
+        "endDate": "2020",
+        "description": "Grade: 2.5 (Good)"
+    }
+]

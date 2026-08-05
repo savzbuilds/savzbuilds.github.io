@@ -1,0 +1,21 @@
+{
+    "name": "Santiago Villavicencio",
+    "title": "Software Developer and DevOps",
+    "email": "villavicencioandrs@gmail.com",
+    "phone": "+49 155 63613195",
+    "location": "Landshut, Bavaria, Germany",
+    "bio": "Master's student in Computer Science with over three years of professional software development experience in automotive software and cloud technologies. Hands-on with GitHub Copilot and Copilot CLI (custom agents, agent skills, instructions), MCP, local LLM deployment via Ollama, and LangChain4j with Quarkus. Interested in keeping AI tooling productive without letting token costs get out of hand.",
+    "profileImage": "assets/profile.jpg",
+    "social": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/santiago-andres-villavicencio-72b0b9140/",
+            "icon": "linkedin"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/santiago200031",
+            "icon": "github"
+        }
+    ]
+}

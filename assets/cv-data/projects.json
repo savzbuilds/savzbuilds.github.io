@@ -1,0 +1,96 @@
+[
+    {
+        "id": 1,
+        "order": 1,
+        "title": "VS Code AI Agents and Smart Monitoring (MCP -> Grafana)",
+        "description": "Built custom GitHub Copilot/Copilot CLI agents, Agent Skills, and instructions for the team, and set up MCP servers in Docker connecting VS Code to Grafana and Tempo for smart monitoring, all configured from the IDE. Also worked out ways to cut Copilot/token costs without losing productivity.",
+        "technologies": [
+            "VS Code",
+            "GitHub Copilot",
+            "GitHub Copilot CLI",
+            "Docker",
+            "MCP",
+            "Grafana",
+            "Tempo",
+            "AI Agents",
+            "Agent Skills",
+            "Cost Optimization"
+        ]
+    },
+    {
+        "id": 4,
+        "order": 2,
+        "title": "LLM-Powered Java Application",
+        "description": "Built an intelligent application using LangChain4j with Quarkus framework, integrating local LLMs via Ollama for natural language processing tasks and automated code assistance",
+        "technologies": [
+            "LangChain4j",
+            "Quarkus",
+            "Ollama",
+            "Java",
+            "LLM Integration"
+        ]
+    },
+    {
+        "id": 5,
+        "order": 3,
+        "title": "Automotive Software Development A (NTT DATA)",
+        "description": "Contributed to large-scale automotive software systems for NTT DATA with focus on reliability and performance",
+        "technologies": [
+            "Java",
+            "AWS",
+            "REST APIs",
+            "Scrum",
+            "Git"
+        ]
+    },
+    {
+        "id": 2,
+        "order": 4,
+        "title": "Automotive Software Project B (NTT DATA)",
+        "description": "Contributed to automotive software development project focusing on vehicle systems integration and cloud connectivity",
+        "technologies": [
+            "Java",
+            "AWS",
+            "REST APIs",
+            "Git",
+            "Scrum"
+        ]
+    },
+    {
+        "id": 3,
+        "order": 5,
+        "title": "Automotive Software Project C (NTT DATA)",
+        "description": "Developed features for automotive systems with focus on reliability and performance optimization",
+        "technologies": [
+            "Java",
+            "AWS",
+            "REST APIs",
+            "Git",
+            "CI/CD"
+        ]
+    },
+    {
+        "id": 6,
+        "order": 6,
+        "title": "Blazor Web Applications",
+        "description": "Developed modern web applications using Blazor framework with automated workflows and team communication bots",
+        "technologies": [
+            "Blazor",
+            "C#",
+            "OutSystems",
+            "Git"
+        ]
+    },
+    {
+        "id": 7,
+        "order": 7,
+        "title": "Water Treatment Management System",
+        "description": "Designed and developed a comprehensive Java application for water treatment facility management with MySQL backend",
+        "technologies": [
+            "Java",
+            "MySQL",
+            "iReport",
+            "NetBeans"
+        ]
+    }
+]

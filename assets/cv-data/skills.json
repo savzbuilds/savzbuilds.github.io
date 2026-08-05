@@ -1,0 +1,105 @@
+[
+    {
+        "category": "Backend Development",
+        "order": 1,
+        "proficiency": "Expert",
+        "technologies": [
+            "Java",
+            "Python",
+            "REST APIs",
+            "Microservices",
+            "Quarkus"
+        ]
+    },
+    {
+        "category": "Cloud and DevOps",
+        "order": 2,
+        "proficiency": "Advanced",
+        "technologies": [
+            "AWS",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Git",
+            "GitHub Actions"
+        ]
+    },
+    {
+        "category": "LLM and AI Tools",
+        "order": 3,
+        "proficiency": "Advanced",
+        "technologies": [
+            "MCP (Model Context Protocol)",
+            "Fast MCP",
+            "Ollama",
+            "LangChain4j",
+            "Quarkus",
+            "Local LLM Deployment",
+            "Prompt Engineering",
+            "OpenCode",
+            "GitHub Copilot",
+            "GitHub Copilot CLI",
+            "Custom Agents and Agent Skills",
+            "Agent Instructions Design",
+            "VS Code AI Agents"
+        ]
+    },
+    {
+        "category": "AI and Machine Learning",
+        "order": 4,
+        "proficiency": "Advanced",
+        "technologies": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Neural Networks",
+            "GenAI",
+            "LLM Integration",
+            "RAG (Retrieval-Augmented Generation)"
+        ]
+    },
+    {
+        "category": "GenAI Engineering and Ops",
+        "order": 5,
+        "proficiency": "Advanced",
+        "technologies": [
+            "Agent/LLM Deployment Strategy",
+            "Cost-Efficient Copilot and Token Usage",
+            "Grafana",
+            "Tempo",
+            "Smart Monitoring via MCP",
+            "AI-Assisted Observability"
+        ]
+    },
+    {
+        "category": "Databases",
+        "order": 6,
+        "proficiency": "Advanced",
+        "technologies": [
+            "MySQL",
+            "PostgreSQL",
+            "JDBC",
+            "SQL"
+        ]
+    },
+    {
+        "category": "Agile and Methodologies",
+        "order": 7,
+        "proficiency": "Expert",
+        "technologies": [
+            "Scrum",
+            "JIRA",
+            "Agile Development",
+            "Test-Driven Development"
+        ]
+    },
+    {
+        "category": "Frontend Development",
+        "order": 8,
+        "proficiency": "Intermediate",
+        "technologies": [
+            "Blazor",
+            "HTML/CSS",
+            "Angular"
+        ]
+    }
+]

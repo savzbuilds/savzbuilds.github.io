@@ -1,0 +1,8 @@
+[
+    { "id": "education", "order": 1 },
+    { "id": "experience", "order": 2 },
+    { "id": "projects", "order": 3 },
+    { "id": "skills", "order": 4 },
+    { "id": "languages", "order": 5 },
+    { "id": "certificates", "order": 6 }
+]

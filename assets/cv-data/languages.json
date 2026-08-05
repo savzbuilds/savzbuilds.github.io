@@ -1,0 +1,17 @@
+[
+    {
+        "language": "German",
+        "order": 1,
+        "proficiency": "Fluent (Verhandlungssicher)"
+    },
+    {
+        "language": "English",
+        "order": 2,
+        "proficiency": "Fluent (Verhandlungssicher)"
+    },
+    {
+        "language": "Spanish",
+        "order": 3,
+        "proficiency": "Native"
+    }
+]
