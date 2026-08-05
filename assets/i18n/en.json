@@ -27,6 +27,7 @@
   "VIEW_PROJECT": "View Project",
   "LOADING": "Loading CV...",
   "ERROR": "Error loading CV data",
+  "RETRY": "Retry",
   "CERT_ISSUED": "Issued",
   "CERT_VALID_UNTIL": "Valid until",
   "CERT_CREDENTIAL_ID": "Credential ID"

@@ -20,9 +20,18 @@
             }
         ]
     },
+    "sections": [
+        { "id": "education", "order": 1 },
+        { "id": "experience", "order": 2 },
+        { "id": "projects", "order": 3 },
+        { "id": "skills", "order": 4 },
+        { "id": "languages", "order": 5 },
+        { "id": "certificates", "order": 6 }
+    ],
     "experience": [
         {
             "id": 1,
+            "order": 1,
             "company": "NTT DATA",
             "position": "Software Developer (Student Worker)",
             "startDate": "2023-02",
@@ -62,6 +71,7 @@
         },
         {
             "id": 2,
+            "order": 2,
             "company": "NTT DATA",
             "position": "Software Developer (Internship)",
             "startDate": "2022-10",
@@ -87,6 +97,7 @@
         },
         {
             "id": 3,
+            "order": 3,
             "company": "TÜV SÜD",
             "position": "Software Developer (Student Worker)",
             "startDate": "2021-10",
@@ -109,6 +120,7 @@
         },
         {
             "id": 4,
+            "order": 4,
             "company": "Valeria Espresso Panini Bar",
             "position": "Barista",
             "startDate": "2021-06",
@@ -125,6 +137,7 @@
         },
         {
             "id": 5,
+            "order": 5,
             "company": "Vittal (Self-employed)",
             "position": "Java Developer",
             "startDate": "2020-07",
@@ -151,15 +164,17 @@
     "education": [
         {
             "id": 1,
+            "order": 1,
             "institution": "Hochschule Landshut",
             "degree": "Master of Science",
             "field": "Computer Science (Informatik)",
             "startDate": "2025-03",
-            "endDate": "2026-09",
+            "endDate": "2026-11",
             "description": "Graduate program in Computer Science focused on AI, machine learning, and LLM integration. Current coursework includes mobile development with Kotlin, neural networks, and AI system architecture. Also studying advanced software engineering for complex project management and professional development."
         },
         {
             "id": 2,
+            "order": 2,
             "institution": "Hochschule Landshut",
             "degree": "Bachelor of Science",
             "field": "Computer Science (Informatik)",
@@ -169,6 +184,7 @@
         },
         {
             "id": 3,
+            "order": 3,
             "institution": "Universidad Técnica de Ambato",
             "degree": "Software Engineering",
             "field": "Software",
@@ -180,28 +196,19 @@
     "skills": [
         {
             "category": "Backend Development",
+            "order": 1,
             "proficiency": "Expert",
             "technologies": [
                 "Java",
                 "Python",
-                "C#",
                 "REST APIs",
                 "Microservices",
-                "Spring Boot"
-            ]
-        },
-        {
-            "category": "Frontend Development",
-            "proficiency": "Intermediate",
-            "technologies": [
-                "Blazor",
-                "HTML/CSS",
-                "JavaScript",
-                "Angular"
+                "Quarkus"
             ]
         },
         {
             "category": "Cloud and DevOps",
+            "order": 2,
             "proficiency": "Advanced",
             "technologies": [
                 "AWS",
@@ -213,39 +220,8 @@
             ]
         },
         {
-            "category": "Databases",
-            "proficiency": "Advanced",
-            "technologies": [
-                "MySQL",
-                "PostgreSQL",
-                "JDBC",
-                "SQL"
-            ]
-        },
-        {
-            "category": "Agile and Methodologies",
-            "proficiency": "Expert",
-            "technologies": [
-                "Scrum",
-                "JIRA",
-                "Agile Development",
-                "Test-Driven Development"
-            ]
-        },
-        {
-            "category": "AI and Machine Learning",
-            "proficiency": "Advanced",
-            "technologies": [
-                "Artificial Intelligence",
-                "Machine Learning",
-                "Neural Networks",
-                "GenAI",
-                "LLM Integration",
-                "RAG (Retrieval-Augmented Generation)"
-            ]
-        },
-        {
             "category": "LLM and AI Tools",
+            "order": 3,
             "proficiency": "Advanced",
             "technologies": [
                 "MCP (Model Context Protocol)",
@@ -264,7 +240,21 @@
             ]
         },
         {
+            "category": "AI and Machine Learning",
+            "order": 4,
+            "proficiency": "Advanced",
+            "technologies": [
+                "Artificial Intelligence",
+                "Machine Learning",
+                "Neural Networks",
+                "GenAI",
+                "LLM Integration",
+                "RAG (Retrieval-Augmented Generation)"
+            ]
+        },
+        {
             "category": "GenAI Engineering and Ops",
+            "order": 5,
             "proficiency": "Advanced",
             "technologies": [
                 "Agent/LLM Deployment Strategy",
@@ -274,81 +264,44 @@
                 "Smart Monitoring via MCP",
                 "AI-Assisted Observability"
             ]
+        },
+        {
+            "category": "Databases",
+            "order": 6,
+            "proficiency": "Advanced",
+            "technologies": [
+                "MySQL",
+                "PostgreSQL",
+                "JDBC",
+                "SQL"
+            ]
+        },
+        {
+            "category": "Agile and Methodologies",
+            "order": 7,
+            "proficiency": "Expert",
+            "technologies": [
+                "Scrum",
+                "JIRA",
+                "Agile Development",
+                "Test-Driven Development"
+            ]
+        },
+        {
+            "category": "Frontend Development",
+            "order": 8,
+            "proficiency": "Intermediate",
+            "technologies": [
+                "Blazor",
+                "HTML/CSS",
+                "Angular"
+            ]
         }
     ],
     "projects": [
         {
-            "id": 7,
-            "title": "Water Treatment Management System",
-            "description": "Designed and developed a comprehensive Java application for water treatment facility management with MySQL backend",
-            "technologies": [
-                "Java",
-                "MySQL",
-                "iReport",
-                "NetBeans"
-            ]
-        },
-        {
-            "id": 6,
-            "title": "Blazor Web Applications",
-            "description": "Developed modern web applications using Blazor framework with automated workflows and team communication bots",
-            "technologies": [
-                "Blazor",
-                "C#",
-                "OutSystems",
-                "Git"
-            ]
-        },
-        {
-            "id": 5,
-            "title": "Automotive Software Development A (NTT DATA)",
-            "description": "Contributed to large-scale automotive software systems for NTT DATA with focus on reliability and performance",
-            "technologies": [
-                "Java",
-                "AWS",
-                "REST APIs",
-                "Scrum",
-                "Git"
-            ]
-        },
-        {
-            "id": 4,
-            "title": "LLM-Powered Java Application",
-            "description": "Built an intelligent application using LangChain4j with Quarkus framework, integrating local LLMs via Ollama for natural language processing tasks and automated code assistance",
-            "technologies": [
-                "LangChain4j",
-                "Quarkus",
-                "Ollama",
-                "Java",
-                "LLM Integration"
-            ]
-        },
-        {
-            "id": 2,
-            "title": "Automotive Software Project B (NTT DATA)",
-            "description": "Contributed to automotive software development project focusing on vehicle systems integration and cloud connectivity",
-            "technologies": [
-                "Java",
-                "AWS",
-                "REST APIs",
-                "Git",
-                "Scrum"
-            ]
-        },
-        {
-            "id": 3,
-            "title": "Automotive Software Project C (NTT DATA)",
-            "description": "Developed features for automotive systems with focus on reliability and performance optimization",
-            "technologies": [
-                "Java",
-                "AWS",
-                "REST APIs",
-                "Git",
-                "CI/CD"
-            ]
-        },
-        {
             "id": 1,
+            "order": 1,
             "title": "VS Code AI Agents and Smart Monitoring (MCP -> Grafana)",
             "description": "Built custom GitHub Copilot/Copilot CLI agents, Agent Skills, and instructions for the team, and set up MCP servers in Docker connecting VS Code to Grafana and Tempo for smart monitoring, all configured from the IDE. Also worked out ways to cut Copilot/token costs without losing productivity.",
             "technologies": [
@@ -363,11 +316,88 @@
                 "Agent Skills",
                 "Cost Optimization"
             ]
+        },
+        {
+            "id": 4,
+            "order": 2,
+            "title": "LLM-Powered Java Application",
+            "description": "Built an intelligent application using LangChain4j with Quarkus framework, integrating local LLMs via Ollama for natural language processing tasks and automated code assistance",
+            "technologies": [
+                "LangChain4j",
+                "Quarkus",
+                "Ollama",
+                "Java",
+                "LLM Integration"
+            ]
+        },
+        {
+            "id": 5,
+            "order": 3,
+            "title": "Automotive Software Development A (NTT DATA)",
+            "description": "Contributed to large-scale automotive software systems for NTT DATA with focus on reliability and performance",
+            "technologies": [
+                "Java",
+                "AWS",
+                "REST APIs",
+                "Scrum",
+                "Git"
+            ]
+        },
+        {
+            "id": 2,
+            "order": 4,
+            "title": "Automotive Software Project B (NTT DATA)",
+            "description": "Contributed to automotive software development project focusing on vehicle systems integration and cloud connectivity",
+            "technologies": [
+                "Java",
+                "AWS",
+                "REST APIs",
+                "Git",
+                "Scrum"
+            ]
+        },
+        {
+            "id": 3,
+            "order": 5,
+            "title": "Automotive Software Project C (NTT DATA)",
+            "description": "Developed features for automotive systems with focus on reliability and performance optimization",
+            "technologies": [
+                "Java",
+                "AWS",
+                "REST APIs",
+                "Git",
+                "CI/CD"
+            ]
+        },
+        {
+            "id": 6,
+            "order": 6,
+            "title": "Blazor Web Applications",
+            "description": "Developed modern web applications using Blazor framework with automated workflows and team communication bots",
+            "technologies": [
+                "Blazor",
+                "C#",
+                "OutSystems",
+                "Git"
+            ]
+        },
+        {
+            "id": 7,
+            "order": 7,
+            "title": "Water Treatment Management System",
+            "description": "Designed and developed a comprehensive Java application for water treatment facility management with MySQL backend",
+            "technologies": [
+                "Java",
+                "MySQL",
+                "iReport",
+                "NetBeans"
+            ]
         }
     ],
     "certificates": [
         {
             "id": 1,
+            "order": 1,
             "name": "OpenAI Technical Practitioner",
             "issuer": "OpenAI",
             "issueDate": "2026-08",
@@ -378,14 +408,17 @@
     "languages": [
         {
             "language": "German",
+            "order": 1,
             "proficiency": "Fluent (Verhandlungssicher)"
         },
         {
             "language": "English",
+            "order": 2,
             "proficiency": "Fluent (Verhandlungssicher)"
         },
         {
             "language": "Spanish",
+            "order": 3,
             "proficiency": "Native"
         }
     ]

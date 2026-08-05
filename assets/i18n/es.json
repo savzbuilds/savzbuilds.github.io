@@ -27,6 +27,7 @@
   "VIEW_PROJECT": "Ver proyecto",
   "LOADING": "Cargando CV...",
   "ERROR": "Error al cargar los datos del CV",
+  "RETRY": "Reintentar",
   "CERT_ISSUED": "Emitido",
   "CERT_VALID_UNTIL": "Válido hasta",
   "CERT_CREDENTIAL_ID": "ID de credencial"

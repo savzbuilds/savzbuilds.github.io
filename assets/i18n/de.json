@@ -27,6 +27,7 @@
   "VIEW_PROJECT": "Projekt ansehen",
   "LOADING": "CV wird geladen...",
   "ERROR": "Fehler beim Laden der CV-Daten",
+  "RETRY": "Erneut versuchen",
   "CERT_ISSUED": "Ausgestellt",
   "CERT_VALID_UNTIL": "Gültig bis",
   "CERT_CREDENTIAL_ID": "Nachweis-ID"
