@@ -4,7 +4,8 @@
     "EXPERIENCE": "Experiencia",
     "SKILLS": "Habilidades",
     "EDUCATION": "Educación",
-    "PROJECTS": "Proyectos"
+    "PROJECTS": "Proyectos",
+    "CERTIFICATES": "Certificados"
   },
   "HERO": {
     "TITLE": "Desarrollador de Software",
@@ -13,10 +14,11 @@
   },
   "SECTIONS": {
     "EXPERIENCE": "Experiencia Profesional",
-    "SKILLS": "Habilidades y Experiencia",
+    "SKILLS": "Habilidades",
     "EDUCATION": "Educación",
-    "PROJECTS": "Proyectos Destacados",
-    "LANGUAGES": "Idiomas"
+    "PROJECTS": "Proyectos",
+    "LANGUAGES": "Idiomas",
+    "CERTIFICATES": "Certificados"
   },
   "FOOTER": {
     "COPYRIGHT": "Todos los derechos reservados",
@@ -24,5 +26,8 @@
   },
   "VIEW_PROJECT": "Ver proyecto",
   "LOADING": "Cargando CV...",
-  "ERROR": "Error al cargar los datos del CV"
+  "ERROR": "Error al cargar los datos del CV",
+  "CERT_ISSUED": "Emitido",
+  "CERT_VALID_UNTIL": "Válido hasta",
+  "CERT_CREDENTIAL_ID": "ID de credencial"
 }

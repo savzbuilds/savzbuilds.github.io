@@ -1,11 +1,11 @@
 {
     "profile": {
         "name": "Santiago Villavicencio",
-        "title": "Software Developer",
+        "title": "Software Developer and DevOps",
         "email": "villavicencioandrs@gmail.com",
         "phone": "+49 155 63613195",
         "location": "Landshut, Bavaria, Germany",
-        "bio": "Master's student in Computer Science with 3+ years of professional software development experience. Specialized in automotive software development, cloud technologies, and AI/LLM integration. Experienced in MCP (Model Context Protocol), local LLM deployment using Ollama, LangChain4j with Quarkus framework. Passionate about building intelligent applications and always open to exchanging ideas and collaborating on innovative projects.",
+        "bio": "Master's student in Computer Science with over three years of professional software development experience in automotive software and cloud technologies. Hands-on with GitHub Copilot and Copilot CLI (custom agents, agent skills, instructions), MCP, local LLM deployment via Ollama, and LangChain4j with Quarkus. Interested in keeping AI tooling productive without letting token costs get out of hand.",
         "profileImage": "assets/profile.jpg",
         "social": [
             {
@@ -28,18 +28,19 @@
             "startDate": "2023-02",
             "endDate": null,
             "current": true,
-            "description": "Software development for the automotive sector with 3+ years of professional experience in Java and cloud technologies. Currently working on team efficiency improvements through VS Code with GitHub Copilot integration",
+            "description": "Automotive software development in Java and cloud technologies, plus setting up GitHub Copilot, Copilot CLI, custom agents, and MCP tooling for the team, directly in the IDE.",
             "highlights": [
-                "Participation in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
-                "Processing of user stories and business requirements",
-                "Ensuring business logic through unit and integration tests",
-                "Analysis and resolution of defects and incidents",
-                "AWS cloud infrastructure management and RESTful Web Services implementation",
-                "Documentation and knowledge transfer",
-                "Exploration of AI/LLM integration for automation and productivity enhancement",
-                "Developed specialized VS Code agents and custom skills to improve team productivity",
-                "Configured MCP servers through Docker for seamless integration",
-                "Worked on 2 additional automotive software projects with focus on system reliability"
+                "Participate in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
+                "Translate user stories and business requirements into technical implementations",
+                "Use unit and integration tests to verify business logic",
+                "Analyze and resolve software defects and incidents",
+                "Manage AWS cloud infrastructure and implement RESTful Web Services",
+                "Create documentation and lead knowledge transfer sessions",
+                "Integrate GitHub Copilot and Copilot CLI to automate repetitive tasks",
+                "Build custom VS Code agents, Agent Skills, and instructions for the team",
+                "Configure MCP servers via VS-Code-MCP and wire them into Grafana for monitoring",
+                "Set internal guidelines for deploying and using Agents/LLMs, including keeping Copilot and token usage cost-effective",
+                "Contributed to two additional automotive software projects focusing on system reliability"
             ],
             "technologies": [
                 "AWS",
@@ -50,8 +51,13 @@
                 "Scrum",
                 "VS Code",
                 "GitHub Copilot",
+                "GitHub Copilot CLI",
                 "Docker",
-                "MCP"
+                "MCP",
+                "Grafana",
+                "Tempo",
+                "Ollama",
+                "Quarkus"
             ]
         },
         {
@@ -61,15 +67,15 @@
             "startDate": "2022-10",
             "endDate": "2023-02",
             "current": false,
-            "description": "Internship in Portfolio Application & DevOps Services for automotive software development",
+            "description": "Internship in Portfolio Application and DevOps Services for automotive software development",
             "highlights": [
-                "Participated in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
-                "Processed user stories and technical tasks",
-                "Ensured business functionality through unit and integration tests",
-                "Delivered presentations of work results to customers",
+                "Participated in Scrum ceremonies",
+                "Handled user stories and technical tasks",
+                "Verified business functionality through unit and integration testing",
+                "Presented project results to customers",
                 "Analyzed and fixed defects",
-                "Analyzed and processed incidents according to Service Level Agreements",
-                "Documentation"
+                "Handled incidents according to Service Level Agreements (SLAs)",
+                "Produced technical documentation"
             ],
             "technologies": [
                 "AWS",
@@ -88,10 +94,10 @@
             "current": false,
             "description": "Software development and cloud technology projects using modern web frameworks",
             "highlights": [
-                "Supported projects with Blazor web framework using GitHub as repository",
-                "Created workflows to automate tasks",
-                "Created ChatBots in MS Teams for customer inquiries",
-                "Git repository management and version control"
+                "Developed projects using the Blazor web framework and GitHub",
+                "Built workflows to automate repetitive tasks",
+                "Created MS Teams ChatBots for customer inquiries",
+                "Managed Git repositories and version control"
             ],
             "technologies": [
                 "Blazor",
@@ -150,7 +156,7 @@
             "field": "Computer Science (Informatik)",
             "startDate": "2025-03",
             "endDate": "2026-09",
-            "description": "Graduate program in Computer Science with focus on artificial intelligence, machine learning, and LLM integration. Current semester includes mobile application development with Kotlin, machine learning coursework, neural networks, and AI system architecture. Advanced software engineering module focusing on managing complex software projects and career development."
+            "description": "Graduate program in Computer Science focused on AI, machine learning, and LLM integration. Current coursework includes mobile development with Kotlin, neural networks, and AI system architecture. Also studying advanced software engineering for complex project management and professional development."
         },
         {
             "id": 2,
@@ -195,7 +201,7 @@
             ]
         },
         {
-            "category": "Cloud & DevOps",
+            "category": "Cloud and DevOps",
             "proficiency": "Advanced",
             "technologies": [
                 "AWS",
@@ -217,7 +223,7 @@
             ]
         },
         {
-            "category": "Agile & Methodologies",
+            "category": "Agile and Methodologies",
             "proficiency": "Expert",
             "technologies": [
                 "Scrum",
@@ -227,7 +233,7 @@
             ]
         },
         {
-            "category": "AI & Machine Learning",
+            "category": "AI and Machine Learning",
             "proficiency": "Advanced",
             "technologies": [
                 "Artificial Intelligence",
@@ -239,7 +245,7 @@
             ]
         },
         {
-            "category": "LLM & AI Tools",
+            "category": "LLM and AI Tools",
             "proficiency": "Advanced",
             "technologies": [
                 "MCP (Model Context Protocol)",
@@ -251,7 +257,22 @@
                 "Prompt Engineering",
                 "OpenCode",
                 "GitHub Copilot",
+                "GitHub Copilot CLI",
+                "Custom Agents and Agent Skills",
+                "Agent Instructions Design",
                 "VS Code AI Agents"
+            ]
+        },
+        {
+            "category": "GenAI Engineering and Ops",
+            "proficiency": "Advanced",
+            "technologies": [
+                "Agent/LLM Deployment Strategy",
+                "Cost-Efficient Copilot and Token Usage",
+                "Grafana",
+                "Tempo",
+                "Smart Monitoring via MCP",
+                "AI-Assisted Observability"
             ]
         }
     ],
@@ -328,16 +349,30 @@
         },
         {
             "id": 1,
-            "title": "VS Code AI Agents and Team Efficiency",
-            "description": "Led development of specialized agents and custom VS Code skills to improve team productivity. Utilized VS Code with GitHub Copilot for enhanced development workflow. Configured MCP servers through Docker for seamless integration.",
+            "title": "VS Code AI Agents and Smart Monitoring (MCP -> Grafana)",
+            "description": "Built custom GitHub Copilot/Copilot CLI agents, Agent Skills, and instructions for the team, and set up MCP servers in Docker connecting VS Code to Grafana and Tempo for smart monitoring, all configured from the IDE. Also worked out ways to cut Copilot/token costs without losing productivity.",
             "technologies": [
                 "VS Code",
                 "GitHub Copilot",
+                "GitHub Copilot CLI",
                 "Docker",
                 "MCP",
+                "Grafana",
+                "Tempo",
                 "AI Agents",
-                "Team Productivity"
+                "Agent Skills",
+                "Cost Optimization"
             ]
+        }
+    ],
+    "certificates": [
+        {
+            "id": 1,
+            "name": "OpenAI Technical Practitioner",
+            "issuer": "OpenAI",
+            "issueDate": "2026-08",
+            "expiryDate": "2027-08",
+            "credentialId": "719298794"
         }
     ],
     "languages": [

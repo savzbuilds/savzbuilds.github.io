@@ -4,7 +4,8 @@
     "EXPERIENCE": "Erfahrung",
     "SKILLS": "Fähigkeiten",
     "EDUCATION": "Ausbildung",
-    "PROJECTS": "Projekte"
+    "PROJECTS": "Projekte",
+    "CERTIFICATES": "Zertifikate"
   },
   "HERO": {
     "TITLE": "Softwareentwickler",
@@ -13,10 +14,11 @@
   },
   "SECTIONS": {
     "EXPERIENCE": "Berufserfahrung",
-    "SKILLS": "Fähigkeiten & Expertise",
+    "SKILLS": "Fähigkeiten",
     "EDUCATION": "Ausbildung",
     "PROJECTS": "Projekte",
-    "LANGUAGES": "Sprachen"
+    "LANGUAGES": "Sprachen",
+    "CERTIFICATES": "Zertifikate"
   },
   "FOOTER": {
     "COPYRIGHT": "Alle Rechte vorbehalten",
@@ -24,5 +26,8 @@
   },
   "VIEW_PROJECT": "Projekt ansehen",
   "LOADING": "CV wird geladen...",
-  "ERROR": "Fehler beim Laden der CV-Daten"
+  "ERROR": "Fehler beim Laden der CV-Daten",
+  "CERT_ISSUED": "Ausgestellt",
+  "CERT_VALID_UNTIL": "Gültig bis",
+  "CERT_CREDENTIAL_ID": "Nachweis-ID"
 }

@@ -4,7 +4,8 @@
     "EXPERIENCE": "Experience",
     "SKILLS": "Skills",
     "EDUCATION": "Education",
-    "PROJECTS": "Projects"
+    "PROJECTS": "Projects",
+    "CERTIFICATES": "Certificates"
   },
   "HERO": {
     "TITLE": "Software Developer",
@@ -13,10 +14,11 @@
   },
   "SECTIONS": {
     "EXPERIENCE": "Professional Experience",
-    "SKILLS": "Skills & Expertise",
+    "SKILLS": "Skills",
     "EDUCATION": "Education",
-    "PROJECTS": "Featured Projects",
-    "LANGUAGES": "Languages"
+    "PROJECTS": "Projects",
+    "LANGUAGES": "Languages",
+    "CERTIFICATES": "Certificates"
   },
   "FOOTER": {
     "COPYRIGHT": "All rights reserved",
@@ -24,5 +26,8 @@
   },
   "VIEW_PROJECT": "View Project",
   "LOADING": "Loading CV...",
-  "ERROR": "Error loading CV data"
+  "ERROR": "Error loading CV data",
+  "CERT_ISSUED": "Issued",
+  "CERT_VALID_UNTIL": "Valid until",
+  "CERT_CREDENTIAL_ID": "Credential ID"
 }
