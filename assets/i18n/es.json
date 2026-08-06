@@ -26,6 +26,10 @@
     "BUILT_WITH": "Creado con Angular & ❤️"
   },
   "VIEW_PROJECT": "Ver proyecto",
+  "CARD": {
+    "SHOW_MORE": "Mostrar más",
+    "SHOW_LESS": "Mostrar menos"
+  },
   "LOADING": "Cargando CV...",
   "ERROR": "Error al cargar los datos del CV",
   "RETRY": "Reintentar",
