@@ -1,4 +1,5 @@
 [
+    { "id": "about", "order": 0 },
     { "id": "education", "order": 1 },
     { "id": "experience", "order": 2 },
     { "id": "projects", "order": 3 },
