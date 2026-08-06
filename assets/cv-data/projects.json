@@ -2,8 +2,8 @@
     {
         "id": 1,
         "order": 1,
-        "title": "VS Code AI Agents and Smart Monitoring (MCP -> Grafana)",
-        "description": "Built custom GitHub Copilot/Copilot CLI agents, Agent Skills, and instructions for the team, and set up MCP servers in Docker connecting VS Code to Grafana and Tempo for smart monitoring, all configured from the IDE. Also worked out ways to cut Copilot/token costs without losing productivity.",
+        "title": "VS Code / IntelliJ AI Agents",
+        "description": "Built custom GitHub Copilot/Copilot CLI agents, Agent Skills, and instructions for the team, and set up MCP servers connecting VS Code to different services like Grafana for smart monitoring, all configured from the IDE. Also worked out ways to cut Copilot/token costs without losing productivity.",
         "technologies": [
             "VS Code",
             "GitHub Copilot",
@@ -14,7 +14,7 @@
             "Tempo",
             "AI Agents",
             "Agent Skills",
-            "Cost Optimization"
+            "Token Cost Optimization"
         ]
     },
     {

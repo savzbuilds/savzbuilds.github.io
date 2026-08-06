@@ -9,25 +9,19 @@
         "current": true,
         "description": "Automotive software development in Java and cloud technologies, plus setting up GitHub Copilot, Copilot CLI, custom agents, and MCP tooling for the team, directly in the IDE.",
         "highlights": [
+            "Integrate GitHub Copilot and Copilot CLI to automate repetitive tasks",
+            "Build custom VS Code agents, Agent Skills, and instructions for the team",
+            "Configure MCP servers via VS-Code-MCP and wire them into Grafana for monitoring",
+            "Set internal guidelines for deploying and using Agents/LLMs, including keeping Copilot and token usage cost-effective",
+            "Contributed to two additional automotive software projects focusing on system reliability",
             "Participate in all Scrum ceremonies (Daily, Refinement, Estimation, Review)",
             "Translate user stories and business requirements into technical implementations",
             "Use unit and integration tests to verify business logic",
             "Analyze and resolve software defects and incidents",
             "Manage AWS cloud infrastructure and implement RESTful Web Services",
-            "Create documentation and lead knowledge transfer sessions",
-            "Integrate GitHub Copilot and Copilot CLI to automate repetitive tasks",
-            "Build custom VS Code agents, Agent Skills, and instructions for the team",
-            "Configure MCP servers via VS-Code-MCP and wire them into Grafana for monitoring",
-            "Set internal guidelines for deploying and using Agents/LLMs, including keeping Copilot and token usage cost-effective",
-            "Contributed to two additional automotive software projects focusing on system reliability"
+            "Create documentation and lead knowledge transfer sessions"
         ],
         "technologies": [
-            "AWS",
-            "RESTful Web Services",
-            "Git",
-            "Java",
-            "Python",
-            "Scrum",
             "VS Code",
             "GitHub Copilot",
             "GitHub Copilot CLI",
@@ -36,7 +30,14 @@
             "Grafana",
             "Tempo",
             "Ollama",
-            "Quarkus"
+            "Quarkus",
+            "AWS",
+            "RESTful Web Services",
+            "Git",
+            "Java",
+            "Python",
+            "Scrum",
+            "Pact (Contract Testing)"
         ]
     },
     {

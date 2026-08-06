@@ -7,5 +7,51 @@
         "issueDate": "2026-08",
         "expiryDate": "2027-08",
         "credentialId": "719298794"
+    },
+    {
+        "id": 2,
+        "order": 2,
+        "name": "MCP Crash Course: Complete Model Context Protocol in a Day",
+        "issuer": "Udemy",
+        "issueDate": "2025-08",
+        "credentialId": "UC-14ad48bc-1a50-4ffd-b825-9882b436fb23"
+    },
+    {
+        "id": 3,
+        "order": 3,
+        "name": "GenAI Akademie: Gelber Gürtel Stufe 2 für Entwickler (Yellow Belt L2 for Dev. - DE)",
+        "issuer": "NTT DATA Group",
+        "issueDate": "2025-08",
+        "credentialId": "15884106"
+    },
+    {
+        "id": 4,
+        "order": 4,
+        "name": "GenAI-Akademie: Gelber Gürtel Level 1 (Yellow Belt L1 - DE)",
+        "issuer": "NTT DATA Group",
+        "issueDate": "2025-02",
+        "credentialId": "13514444"
+    },
+    {
+        "id": 5,
+        "order": 5,
+        "name": "GenAI Academy: White Belt",
+        "issuer": "NTT DATA Group",
+        "issueDate": "2025-02",
+        "credentialId": "13514211"
+    },
+    {
+        "id": 6,
+        "order": 6,
+        "name": "Spring Boot Grundkurs",
+        "issuer": "LinkedIn",
+        "issueDate": "2021-04"
+    },
+    {
+        "id": 7,
+        "order": 7,
+        "name": "Grundlagen der Programmierung: Datenstrukturen",
+        "issuer": "LinkedIn",
+        "issueDate": "2021-04"
     }
 ]
